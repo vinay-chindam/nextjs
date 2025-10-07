@@ -1,14 +1,12 @@
-import Image from "next/image";
-import Link from "next/link";
-
 export default function Home() {
   return (
-    <div>
-      <h1>Hello jee</h1>
-      <Link href='/about'>About</Link>
-      <Link href='/services'>Services</Link>
-      <Link href='/test'>Test</Link>
-      
-    </div>
+    <main>
+      <h1>Welcome to the Blog Platform</h1>
+      <ul>
+        <li><a href="/authors/john-doe">Author: John Doe</a></li>
+        <li><a href="/categories/javascript">Category: JavaScript</a></li>
+        <li><a href="/posts/javascript/nextjs-routing">Post: Routing in Next.js</a></li>
+      </ul>
+    </main>
   );
 }
